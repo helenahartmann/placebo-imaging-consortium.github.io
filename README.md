@@ -69,7 +69,7 @@
 
 *Zhaoxing Wei, PhD, Department of Psychological and Brain Sciences, Dartmouth College, Hanover, New Hampshire*
 
-*Nathalie Wrobel, MD, PhD, Karolinska Institute, Solna, Sweden*
+*Nat Wrobel, MD, PhD, Essen University Hospital, Essen, Germany*
 
 *Fadel Zeidan, PhD, Wake Forest School of Medicine, Winston-Salem, North Carolina, United States*
 
