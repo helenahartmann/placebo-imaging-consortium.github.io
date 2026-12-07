@@ -2,7 +2,6 @@
 
 # Sex/gender differences in placebo analgesia and nocebo hyperalgesia: A pooled individual participant data analysis and living data resource
 
-
 In 2025, the Placebo Imaging Consortium (PIC) joined forces with the Collaborative Research Center SFB/TRR 289 "Treatment Expectation" to create a meta-analytic dataset that investigates both participant and experimenter sex/gender effects in placebo analgesia and nocebo hyperalgesia. At the moment, we are focusing on behavioral effects, but also want to investigate neuroimaging measures later.
 
 ### Project Leads
@@ -21,19 +20,15 @@ In 2025, the Placebo Imaging Consortium (PIC) joined forces with the Collaborati
 
 *Dan-Mikael Ellingsen, PhD, Department of Physics and Computation al Radiology, Division of Radiology and Nuclear Medicine, Oslo University Hospital; School of Health Sciences, Kristiania University of Applied Sciences, Norway*
 
-*Sigrid Elsenbruch, PhD, Department for Neurology and Center for Translational and Behavioral Neuroscience, University Hospital Essen; Department of Medical Psychology and Medical Sociology, Ruhr University Bochum, Germany*
-
-*Sonya Freeman, PhD, Psychiatry Department, Massachusetts General Hospital, Harvard Medical School, Charlestown, MA, USA*
-
 *Stephan Geuter, PhD, Johns Hopkins University, Baltimore, Maryland, United States*
 
 *Helena Hartmann, PhD, Clinical Neurosciences, Department for Neurology and Center for Translational and Behavioral Neuroscience, University Hospital Essen, Essen, Germany*
 
-*Simon S. Kessner, MD, University Medical Center Hamburg–Eppendorf, Hamburg, Germany*
-
 *Jian Kong, MD, Massachusetts General Hospital, Harvard Medical School, Cambridge, Massachusetts, United States*
 
 *Fausta Lui, MD, University of Modena e Reggio Emilia, Modena, Italy*
+
+*Karin Meissner, PhD, Coburg University of Applied Sciences, Germany*
 
 *Marian van der Meulen, PhD, Faculty of Humanities, Education and Social Sciences, Université du Luxembourg, Luxembourg*
 
@@ -41,9 +36,7 @@ In 2025, the Placebo Imaging Consortium (PIC) joined forces with the Collaborati
 
 *Nina Theysohn, MD, Essen University Hospital, Essen, Germany*
 
-*Zhaoxing Wei, PhD, Department of Psychological and Brain Sciences, Dartmouth College, Hanover, NH, United States*
-
-*Nathalie Wrobel, PhD, Karolinska Institute, Solna, Sweden*
+*Nat Wrobel, PhD, Karolinska Institute, Solna, Sweden*
 
 *Fadel Zeidan, PhD, Wake Forest School of Medicine, Winston-Salem, North Carolina, United States*
 
