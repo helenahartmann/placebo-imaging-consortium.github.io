@@ -11,6 +11,8 @@
 
 *Fabrizio Benedetti, MD, University of Turin, Turin, Italy and Plateau Rosà Labs, Plateau Rosà, Switzerland*
 
+*Rotem Botvinik-Nezer, PhD, Department of Psychology, The Hebrew University of Jerusalem, Jerusalem, Israel*
+
 *Christian Büchel, MD, University Medical Center Hamburg–Eppendorf, Hamburg, Germany*
 
 *Jae Chan Choi, MD, PhD, Graduate School of Seoul Cyber University, Seoul, South Korea; Yonsei University, Wonju College of Medicine, Wonju, South Korea, Cham Psychology Brain Health Institute, Seoul, South Korea*
