@@ -9,6 +9,8 @@ In 2025, the Placebo Imaging Consortium (PIC) joined forces with the Collaborati
 [Helena Hartmann](https://helenahartmann.com/), [Belkis Ezgi Arikan](https://scholar.google.com/citations?user=SLHG-DMAAAAJ&hl=de), and [Ulrike Bingel](https://www.uk-essen.de/clinical_neurosciences_bingel)
 
 ### Involved PIC Members
+*Rotem Botvinik-Nezer, PhD, Department of Psychology, The Hebrew University of Jerusalem, Jerusalem, Israel*
+
 *Christian Büchel, MD, University Medical Center Hamburg–Eppendorf, Hamburg, Germany*
 
 *Jae Chan Choi, MD, PhD, Graduate School of Seoul Cyber University, Seoul, South Korea; Yonsei University, Wonju College of Medicine, Wonju, South Korea, Cham Psychology Brain Health Institute, Seoul, South Korea*
